@@ -13,4 +13,4 @@ www     IN  A       10.0.10.6
 @     IN  A       10.0.10.6
 nowy     IN  A       10.0.10.5
 testowy  IN  A       10.0.10.123
-gha      IN  A       10.0.10.31
+gha      IN  A       10.0.10.5
